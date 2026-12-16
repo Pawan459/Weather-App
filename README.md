@@ -1,3 +1,5 @@
+Not maintained since 2020
+
 # Weather App
  A Weather App made on top of Node
 
